@@ -1,0 +1,141 @@
+/* Estilos generales */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #000000;
+    color: #ffffff;
+}
+
+/* Para que las secciones no queden tapadas por el navbar fijo */
+section {
+    scroll-margin-top: 80px;
+}
+
+/* Navbar */
+.navbar-viajes {
+    background-color: rgba(0, 0, 0, 0.35);
+}
+
+.logo-navbar {
+    width: 35px;
+}
+
+.navbar-brand {
+    font-weight: 400;
+}
+
+.nav-link {
+    color: #ffffff;
+}
+
+.nav-link:hover {
+    color: #0dcaf0;
+}
+
+/* Carousel */
+.carousel-img {
+    height: 100vh;
+    object-fit: cover;
+}
+
+/* Títulos */
+h2 {
+    font-weight: 300;
+    text-transform: uppercase;
+}
+
+hr {
+    border: 1px solid #0dcaf0;
+    opacity: 1;
+}
+
+/* Sección Quiénes Somos */
+.icono-info {
+    background-color: #0dcaf0;
+    font-size: 28px;
+    padding: 10px;
+}
+
+#quienes-somos p {
+    font-weight: 300;
+    text-align: justify;
+}
+
+/* Cards destacados */
+.card-destacado {
+    background-color: #0dcaf0;
+    color: #ffffff;
+    border: none;
+}
+
+.card-destacado img {
+    height: 180px;
+    object-fit: cover;
+}
+
+.card-title {
+    font-weight: 400;
+}
+
+.card-text {
+    font-weight: 300;
+}
+
+/* Formulario */
+.form-label {
+    font-weight: 300;
+}
+
+.form-control {
+    border-radius: 4px;
+}
+
+.btn-info {
+    background-color: #0dcaf0;
+    border: none;
+}
+
+.btn-info:hover {
+    background-color: #0bb4d8;
+}
+
+/* Footer */
+.footer-viajes {
+    background-color: #0dcaf0;
+    color: #ffffff;
+}
+
+.footer-viajes h3 {
+    font-weight: 300;
+    margin: 0;
+}
+
+.redes-sociales a {
+    color: #ffffff;
+    font-size: 30px;
+    margin-left: 15px;
+    text-decoration: none;
+}
+
+.redes-sociales a:hover {
+    color: #000000;
+}
+
+/* Ajustes para pantallas pequeñas */
+@media (max-width: 768px) {
+    .carousel-img {
+        height: 60vh;
+    }
+
+    .footer-viajes h3 {
+        font-size: 22px;
+    }
+
+    .redes-sociales a {
+        font-size: 26px;
+        margin: 0 8px;
+    }
+}
